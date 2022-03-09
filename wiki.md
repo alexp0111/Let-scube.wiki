@@ -1,4 +1,5 @@
-## Welcome to the **Let'scube** wiki!
+## <img src="https://github.com/alexp0111/Messenger_project/blob/master/wiki_imgs/rubiks%20cube.png" alt="drawing" width="32"/> Welcome to the **Let'scube** wiki!
+
 
 * Today speedcubing is incredibly large community of enthusiast all over the world 🌎.
 * Every year thousands of people meeting on competitions to define who is the fastest cube solver 💪.
@@ -8,7 +9,7 @@
 This application is created to bring together people who like to solve the Rubik's Cube, help them find friends and let them improve their results together.
 
 
-## Functionality
+## <img src="https://github.com/alexp0111/Messenger_project/blob/master/wiki_imgs/gear.png" alt="drawing" width="32"/> Functionality
 
 * Search speedcubers all over the world
 * Chat with everyone you want and add them to friends
@@ -16,11 +17,11 @@ This application is created to bring together people who like to solve the Rubik
 * Make cubing rooms and compete with your friends
 * Keep cubes collection statistics
 
-## How does it all look?
+## <img src="https://github.com/alexp0111/Messenger_project/blob/master/wiki_imgs/graphic-design.png" alt="drawing" width="32"/> How does it all look?
 …
 
 
-## Contact me
+## <img src="https://github.com/alexp0111/Messenger_project/blob/master/wiki_imgs/contact.png" alt="drawing" width="32"/> Contact me
 
 * [Telegram](https://t.me/Alexp0111)
 * [Gmail](alexpgb0111@gmail.com)
