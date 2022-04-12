@@ -18,7 +18,8 @@ This application is created to bring together people who like to solve the Rubik
 * Keep cubes collection statistics
 
 ## <img src="https://github.com/alexp0111/Messenger_project/blob/master/wiki_imgs/graphic-design.png" alt="drawing" width="32"/> How does it all look?
-[![Watch the video]](https://github.com/alexp0111/Let-scube/blob/master/wiki_imgs/letscube_project_demonstration_(2).mp4)
+
+https://user-images.githubusercontent.com/62151474/162915055-f5113ae3-2cd0-4836-b5e8-4e0c3b1af13a.mp4
 
 
 ## <img src="https://github.com/alexp0111/Messenger_project/blob/master/wiki_imgs/contact.png" alt="drawing" width="32"/> Contact me
